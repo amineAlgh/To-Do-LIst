@@ -1,0 +1,249 @@
+body {
+  background-color: #161616;
+  color: white;
+  font-family: "Segoe UI", Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+  min-height: 100vh;
+  box-sizing: border-box;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+body.dark {
+  background-image: url("./assets/Todo_bg.png");
+  color: white;
+}
+
+body.light {
+  background-image: url("./assets/Todo_light_bg.png");
+  color: #17182c;
+}
+
+.titre {
+  background: linear-gradient(90deg, #6366F1, #9333EA);
+  background-clip: text;
+  color: transparent;
+}
+
+.titreOri {
+  font-size: 40px;
+  transition: color 0.3s ease;
+}
+
+.Nouveau2 {
+  color: #ef4444;
+  animation: diseaper 0.3s ease;
+  transition: all 0.3s ease-in-out;
+}
+
+.Nouveau2:hover {
+  color: red;
+}
+
+#ouAjou {
+  background: rgba(20, 24, 45, 0.65);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  border-radius: 20px;
+  padding: 20px;
+  width: 600px;
+  max-width: 90%;
+  margin: 30px auto;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+#ouAjou:empty {
+  display: none;
+}
+
+#ouAjou p {
+  margin: 0;
+}
+
+.ligne {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 0;
+}
+
+.nouveau {
+  color: hsla(0, 0%, 100%, 0.83);
+  transition: all 0.3s ease;
+  animation: appear 0.3s ease;
+  font-style: oblique;
+  max-width: 250px;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+
+.btnNouveau {
+  border-radius: 7px;
+  cursor: pointer;
+  animation: appear 0.3s ease;
+  transition: all 0.3s ease;
+  object-fit: contain;
+}
+
+.btnNouveau:hover {
+  transform: translateY(-3px);
+}
+
+#input_valeur {
+  background-color: hsla(249, 62%, 35%, 0.834);
+  color: white;
+  transition: all 0.3s ease;
+  width: 500px;
+  max-width: 100%;
+  height: 45px;
+  padding-left: 14px;
+  padding-right: 10px;
+  border-radius: 20px;
+  border: 1px solid #8171d4;
+  outline: none;
+  animation: appear 0.3s ease;
+}
+
+#input_valeur:hover {
+  background-color: hsla(249, 62%, 35%, 0.236);
+  transform: translateY(-4px) scale(1.01);
+}
+
+#input_valeur:focus {
+  border-color: #3bf6ab;
+  box-shadow: 2px 2px 2px #6a00ffca;
+}
+
+#input_valeur::placeholder {
+  color: #b8b5d6;
+  font-size: 16px;
+  font-style: normal;
+  opacity: 1;
+}
+
+.btnAjouter {
+  margin-top: 200px;
+  margin-left: 9px;
+  border-radius: 20px;
+  background-color: hsla(272, 85%, 48%, 0.529);
+  transition: all 0.3s ease;
+  animation: appear 0.3s ease;
+  width: 110px;
+  height: 45px;
+  color: white;
+  cursor: pointer;
+  border: 1px solid #9172c4;
+}
+
+.btnAjouter:hover {
+  background-color: hsla(272, 44%, 61%, 0.529);
+  transform: translateY(-4px) scale(1.01);
+}
+
+.themeToggle {
+  position: fixed;
+  top: 25px;
+  right: 25px;
+  z-index: 10;
+  background-color: rgba(25, 29, 55, 0.8);
+  color: white;
+  border: 1px solid #8b5cf6;
+  border-radius: 25px;
+  padding: 12px 20px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.themeToggle:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px #8b5cf660;
+}
+
+.themeToggle:active {
+  transform: scale(0.95);
+}
+
+body.light .titreOri {
+  color: #17182c;
+}
+
+body.light #ouAjou {
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid #b8a9e8;
+  box-shadow: 0 8px 32px rgba(99, 102, 241, 0.15);
+}
+
+body.light .nouveau {
+  color: #303047;
+}
+
+body.light #input_valeur {
+  background-color: rgba(255, 255, 255, 0.8);
+  color: #17182c;
+  border: 1px solid #b8a9e8;
+}
+
+body.light #input_valeur::placeholder {
+  color: #777487;
+}
+
+body.light #input_valeur:hover {
+  background-color: #f0eaff;
+}
+
+body.light #input_valeur:focus {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 12px #8b5cf650;
+}
+
+body.light .btnAjouter {
+  background-color: #7545df;
+  border: 1px solid #7545df;
+  color: white;
+}
+
+body.light .btnAjouter:hover {
+  background-color: #9266f0;
+}
+
+body.light .themeToggle {
+  background-color: rgba(255, 255, 255, 0.8);
+  color: #303047;
+  border-color: #b8a9e8;
+}
+
+body.light .Nouveau2 {
+  color: #dc2626;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes diseaper {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
